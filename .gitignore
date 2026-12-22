@@ -1,0 +1,33 @@
+# Godot cache, rebuilt automatically
+.godot/
+/android/
+
+# Your own API key. Never commit it.
+beam_config.local.cfg
+.env
+.env.*
+
+# Exported games and signing details
+/build/
+/builds/
+/export/
+export_credentials.cfg
+*.keystore
+*.jks
+
+# Private grant application, including copies in other formats
+grant-application*
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors, tools and operating systems
+.claude/
+.vscode/
+.idea/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

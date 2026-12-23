@@ -34,6 +34,9 @@ The chain is set to mainnet (4337), but the environment is Beta. For testing, us
 - The game must keep running. On a phone, the player has to switch back to it.
 - After four minutes the call ends with `TIMED_OUT`. To allow more time, raise `Beam.config.browser_timeout_seconds`.
 
+**"Beam could not create the session"**
+Your game pays the fee for starting a session. Check that it has BEAM deposited under **manage network funds** in the Beam dashboard. With an empty balance the session fails, even if Beam's browser page shows every step as done.
+
 **The player has to approve a new session unexpectedly**
 A session stops working when:
 - it expires, or the player revokes it
@@ -76,7 +79,7 @@ No API key was found, so nothing is sent to Beam. Add your key and restart the d
 Finish a round with 10 or more points first. Then log in and start a session.
 
 **"Set [demo] contract_address in beam_config.local.cfg"**
-The demo needs one of your own contracts to claim a jar on testnet. See the `[demo]` section of `beam_config.example.cfg`.
+The demo needs one of your own contracts to claim a jar on testnet. [contracts/README.md](../contracts/README.md) has a ready-made one and shows how to publish it.
 
 **The tests print `ERR_FILE_UNRECOGNIZED`**
 This is expected. One test damages a file on purpose. What counts is the last line, which should say "0 checks failed".

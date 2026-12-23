@@ -4,7 +4,7 @@ A Godot 4 addon for the [Beam](https://onbeam.com) gaming network, written entir
 
 This is a community project. It is not made or endorsed by the Beam Foundation.
 
-**Status: 0.1.0, early.** It is tested against mocked responses and Beam's published API schema. A complete login and transaction on Beam's testnet has not been tested yet.
+**Status: 0.1.0, early.** It is tested against mocked responses and Beam's published API schema. Login and sessions also work on Beam's testnet. Claiming an item there has not been tested yet.
 
 | Feature | State |
 | --- | --- |
